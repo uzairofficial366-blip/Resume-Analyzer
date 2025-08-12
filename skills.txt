@@ -1,0 +1,11 @@
+python
+nlp
+machine learning
+deep learning
+tensorflow
+pytorch
+data analysis
+computer vision
+flask
+django
+sql
